@@ -1,0 +1,13 @@
+code,name,semester,type
+CS101,Introduction to Programming,1,Theory
+CS101L,Programming Lab,1,Non-Theory
+MA101,Mathematics I,1,Theory
+PH101,Physics I,1,Theory
+PH101L,Physics Lab,1,Non-Theory
+CH101,Chemistry,1,Theory
+CS201,Data Structures,2,Theory
+CS201L,Data Structures Lab,2,Non-Theory
+MA201,Mathematics II,2,Theory
+EC201,Digital Electronics,2,Theory
+EC201L,Digital Electronics Lab,2,Non-Theory
+EN201,Communication Skills,2,Theory
